@@ -47,9 +47,7 @@ Pinos virtuais do Blynk: V0 e V1 relé 1, V6 relé 2, V8 relé 3, V7 relé 4, V4
 
 Trabalhar com relés em 127 V ou 220 V exige cuidado e conhecimento de instalações elétricas.
 
-## Créditos
 
-A placa ESP32 Automação é da AutoCore Robótica, com hardware projetado por Bruno Raniere ([código de exemplo dele](https://github.com/profBrunoRaniere/esp32automacao)).
 
 ---
 
